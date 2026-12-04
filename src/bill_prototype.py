@@ -50,6 +50,8 @@ def main():
                 continue
             if md > CONTRACT_KVA:
                 log("ALERT", f"{month} max demand {md} kVA exceeds contract {CONTRACT_KVA} kVA")
+            if kwh == 0:
+                log("WARN", f"{month} zero consumption - fixed charges only")
             energy = energy_charge(kwh, slabs)
             fixed = max(md, MIN_BILLING_FRACTION * CONTRACT_KVA) * FIXED_RS_PER_KVA
             penalty = max(0.0, md - CONTRACT_KVA) * FIXED_RS_PER_KVA * PENALTY_FACTOR
@@ -58,7 +60,7 @@ def main():
             results.append({"month": month, "kwh": kwh, "max_demand_kva": md,
                             "energy_rs": round(energy), "fixed_rs": round(fixed),
                             "penalty_rs": round(penalty), "total_rs": round(total),
-                            "rs_per_kwh": round(total / kwh, 2)})
+                            "rs_per_kwh": round(total / kwh, 2) if kwh > 0 else "NA"})
     out = BASE / "reports" / "bill_summary.csv"
     with open(out, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=results[0].keys())
