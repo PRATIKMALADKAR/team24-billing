@@ -1,0 +1,32 @@
+ELECTRICITY BILLING ANALYSIS REPORT (SIMULATED DATA, project-defined tariff)
+Generated: 2026-12-17 06:03:07
+Period: 2021-04 to 2026-03
+Months billed: 56   Records skipped (bad data): 4
+Total estimated bill: Rs 15,300,496
+Total energy: 1,399,399 kWh
+
+COST CONTRIBUTORS (before tax)
+  Slab energy charge : Rs 10,802,180  (74.8%)
+  Fixed demand charge: Rs 3,598,890  (24.9%)
+  Demand penalty     : Rs 33,360  (0.2%)
+
+TOP 3 COSTLIEST MONTHS
+  2025-04: Rs 382,645 (34,069 kWh, MD 263.7 kVA)
+  2026-03: Rs 351,963 (30,719 kWh, MD 266.9 kVA)
+  2024-04: Rs 340,406 (31,425 kWh, MD 242.0 kVA)
+
+Highest cost per kWh : 2024-05 at Rs 12.24/kWh
+Lowest load factor   : 2024-05 (LF = 0.131)
+Largest month-on-month rise: 2022-07 (+36.4%)
+Months with max demand above 250 kVA: 3  -> 2024-05, 2025-04, 2026-03
+
+YEARLY SUMMARY (financial year, April-March)
+  FY2021-22: Rs 2,746,622  251,531 kWh  avg Rs 10.92/kWh  peak 226.2 kVA  penalty Rs 0  alerts 0
+  FY2022-23: Rs 2,908,509  268,916 kWh  avg Rs 10.82/kWh  peak 221.8 kVA  penalty Rs 0  alerts 0
+  FY2023-24: Rs 3,019,001  279,601 kWh  avg Rs 10.8/kWh  peak 245.3 kVA  penalty Rs 0  alerts 0
+  FY2024-25: Rs 3,294,635  295,146 kWh  avg Rs 11.16/kWh  peak 275.0 kVA  penalty Rs 15,000  alerts 1
+  FY2025-26: Rs 3,331,729  304,205 kWh  avg Rs 10.95/kWh  peak 266.9 kVA  penalty Rs 18,360  alerts 2
+
+RECOMMENDATION
+  Keep maximum demand below the contract demand (stagger lab/AC load) to avoid the 2x penalty;
+  shifting energy out of the top slab (above 30,000 kWh) also lowers the average Rs/kWh.
