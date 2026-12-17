@@ -1,0 +1,16 @@
+test,type,expected,obtained,result
+"Energy charge for 12,000 kWh",normal,85000,85000.0,PASS
+"Bill Apr-2024 (30,637 kWh, 219.7 kVA)",normal,325379,325379,PASS
+Valid record accepted,normal,OK,OK,PASS
+"Energy at slab edge 5,000 kWh",boundary,32500,32500.0,PASS
+"Energy just above edge 5,001 kWh",boundary,32507.5,32507.5,PASS
+Penalty at MD = contract (250 kVA),boundary,0,0.0,PASS
+Penalty at MD = 250.1 kVA,boundary,60,60.0,PASS
+Fixed charge below 80% minimum (MD 150),boundary,60000,60000.0,PASS
+Zero consumption: energy charge,boundary,0,0.0,PASS
+MD exactly 375 kVA accepted,boundary,OK,OK,PASS
+Missing demand value,abnormal,WARN,WARN,PASS
+Non-numeric demand (N/A),abnormal,WARN,WARN,PASS
+Negative consumption,abnormal,ERROR,ERROR,PASS
+Demand 480 kVA (out of range),abnormal,ERROR,ERROR,PASS
+Zero or negative demand,abnormal,ERROR,ERROR,PASS
