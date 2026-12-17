@@ -16,4 +16,4 @@ fi
 echo "$1,$prev,$2,$3" >> "$F"
 echo "Added row. Last 3 lines of the file now:"
 tail -n 3 "$F"
-python3 src/bill_prototype.py | tail -n 4
+python3 src/billing_app.py | tail -n 4
